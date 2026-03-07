@@ -5,7 +5,7 @@ from tensorflow.keras.models import load_model
 from streamlit_drawable_canvas import st_canvas
 
 # Load model
-model = load_model("mnist_cnn.h5")
+model = load_model("mnist_mlp.h5")
 
 st.title("🧠 MNIST Handwritten Digit Classifier")
 st.write("Draw a digit (0–9) below:")
